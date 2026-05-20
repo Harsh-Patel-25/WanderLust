@@ -14,18 +14,18 @@ const listingSchema = new mongoose.Schema({
     required: true,
     set: (v) =>
       v === " "
-        ? "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8dHJhdmVsfGVufDB8fDB8fHww"
+        ? "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8dHJhdmVsfGVufDB8fDB8fHww"
         : v,
   },
-  Price: {
+  price: {
     type: Number,
     required: true,
   },
-  Location: {
+  location: {
     type: String,
     required: true,
   },
-  Country: {
+  country: {
     type: String,
     required: true,
   },
